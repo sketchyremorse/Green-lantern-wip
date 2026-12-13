@@ -21,13 +21,18 @@
        $\color{#4B473A}{\texttt{໒ྀི  }}$ $\color{#5F5B61}{\texttt{xe  ·  }}$ $\color{#615F8C}{\texttt{he  ·  a}}$ $\color{#697C99}{\texttt{sk ㅤ࣭ }}$ $\color{#6B869A}{\texttt{ㅤׂ　◌𓂂　  }}$ $\color{#7199A1}{\texttt{𓂃}}$
        <br>
        $\color{#4B473A}{\texttt{⠀𝜗𝜚 }}$ $\color{#5F5B61}{\texttt{‿　◟　}}$ $\color{#615F8C}{\texttt{︵　♱　　}}$ $\color{#697C99}{\texttt{:e:　}}$ $\color{#6B869A}{\texttt{𓏵𓏵　}}$ $\color{#7199A1}{\texttt{ ྀྀི}}$
+       <br>
+       <br>
+       <p align="center">
+       <a href="https://pronouns.cc/@hamfoolish"><img src="https://img.shields.io/badge/%20prns.cc-7199A1?style=flat&textColor=black"> </a>
+ <a href="https://haljordan.atabook.org/"><img src="https://img.shields.io/badge/%20atabook-3B372E?style=flat&textColor=white"> </a>
+       </p>
     </td>
    </tr>
  </table>
 <br>
 <br>
- <a href="https://pronouns.cc/@hamfoolish"><img src="https://img.shields.io/badge/%20prns.cc-7199A1?style=flat&textColor=black"> </a>
- <a href="https://haljordan.atabook.org/"><img src="https://img.shields.io/badge/%20atabook-3B372E?style=flat&textColor=white"> </a>
+ <photo></photo>
 <br>
 <br>
 <br>
