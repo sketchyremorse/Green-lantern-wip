@@ -1,5 +1,5 @@
 <div align="center">
- <intro banner>
+ <img alt="1000001695" src="https://github.com/user-attachments/assets/120a1db6-18bf-412e-b5e0-b4deae76a905" />
 <br>
 <br>
 <br>
@@ -20,8 +20,8 @@
  </table>
 <br>
 <br>
- <a href="https://pronouns.cc/@hamfoolish"><img src="https://img.shields.io/badge/%20prns.cc-000000?style=flat&textColor=white"> </a>
- <a href="https://haljordan.atabook.org/"><img src="https://img.shields.io/badge/%20atabook-000000?style=flat&textColor=white"> 
+ <a href="https://pronouns.cc/@hamfoolish"><img src="https://img.shields.io/badge/%20prns.cc-7199A1?style=flat&textColor=black"> </a>
+ <a href="https://haljordan.atabook.org/"><img src="https://img.shields.io/badge/%20atabook-3B372E?style=flat&textColor=white"> </a>
 <br>
 <br>
 <br>
