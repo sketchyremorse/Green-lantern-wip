@@ -10,7 +10,7 @@
  <table>
    <tr>
     <td>
-      <banner icon>
+      <img alt="1000001697" src="https://github.com/user-attachments/assets/d6c64498-6063-49bc-b9af-036d2e66c257" />
     </td>
     <td>
       <chibi icon>
@@ -34,4 +34,8 @@
  </p>
   $\color{#}{\texttt{TEXT}}$ $\color{#}{\texttt{TEXT}}$ $\color{#}{\texttt{TEXT}}$
   <photo banner>
+  <br>
+  <br>
+  <br>
+  <img alt="1000001696" src="https://github.com/user-attachments/assets/1e9b4da5-9e58-4122-892f-d4305dfaef17" />
 </div>
