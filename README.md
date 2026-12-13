@@ -14,7 +14,13 @@
     </td>
     <td>
       <chibi icon>
-      $\color{#}{\texttt{TEXT}}$ $\color{#}{\texttt{TEXT}}$ $\color{#}{\texttt{TEXT}}$ $\color{#}{\texttt{TEXT}}$
+      $\color{#4B473A}{\texttt{⠀𝄞　　}}$ $\color{#5F5B61}{\texttt{𓏼　　}}$ $\color{#615F8C}{\texttt{◜ ͡  　　}}$ $\color{#697C99}{\texttt{𓈒 　　}}$ $\color{#6B869A}{\texttt{ ݁　　　}}$ $\color{#7199A1}{\texttt{♪}}$
+       <br>
+       $\color{#4B473A}{\texttt{　　　}}$ $\color{#5F5B61}{\texttt{ꔫ}}$ $\color{#615F8C}{\texttt{　𐔌   .  ⋮ h}}$ $\color{#697C99}{\texttt{al﹕myr}}$ $\color{#6B869A}{\texttt{a  .ᐟ  ֹ 　}}$ $\color{#7199A1}{\texttt{₊}}$
+       <br>
+       $\color{#4B473A}{\texttt{໒ྀི  }}$ $\color{#5F5B61}{\texttt{xe  ·  }}$ $\color{#615F8C}{\texttt{he  ·  a}}$ $\color{#697C99}{\texttt{sk ㅤ࣭ }}$ $\color{#6B869A}{\texttt{ㅤׂ　◌𓂂　  }}$ $\color{#7199A1}{\texttt{𓂃}}$
+       <br>
+       $\color{#4B473A}{\texttt{⠀𝜗𝜚 }}$ $\color{#5F5B61}{\texttt{‿　◟　}}$ $\color{#615F8C}{\texttt{︵　♱　　}}$ $\color{#697C99}{\texttt{:e:　}}$ $\color{#6B869A}{\texttt{𓏵𓏵　}}$ $\color{#7199A1}{\texttt{ ྀྀི}}$
     </td>
    </tr>
  </table>
