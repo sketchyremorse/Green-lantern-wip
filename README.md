@@ -16,7 +16,7 @@
       <chibi icon>
       $\color{#4B473A}{\texttt{⠀𝄞　　}}$ $\color{#5F5B61}{\texttt{𓏼　　}}$ $\color{#615F8C}{\texttt{◜ ͡  　　}}$ $\color{#697C99}{\texttt{𓈒 　　}}$ $\color{#6B869A}{\texttt{ ݁　　　}}$ $\color{#7199A1}{\texttt{♪}}$
        <br>
-       $\color{#4B473A}{\texttt{　　　}}$ $\color{#5F5B61}{\texttt{ꔫ}}$ $\color{#615F8C}{\texttt{　𐔌   .  ⋮ h}}$ $\color{#697C99}{\texttt{al﹕myr}}$ $\color{#6B869A}{\texttt{a  .ᐟ  ֹ 　}}$ $\color{#7199A1}{\texttt{₊}}$
+       $\color{#4B473A}{\texttt{　　　}}$ $\color{#5F5B61}{\texttt{ꔫ}}$ $\color{#615F8C}{\texttt{　𐔌   .  ⋮ h}}$ $\color{#697C99}{\texttt{al﹕gam}}$ $\color{#6B869A}{\texttt{bit  .ᐟ  ֹ 　}}$ $\color{#7199A1}{\texttt{it  .ᐟ  ֹ 　₊}}$
        <br>
        $\color{#4B473A}{\texttt{　　໒ྀི  }}$ $\color{#5F5B61}{\texttt{xe  ·  }}$ $\color{#615F8C}{\texttt{he  ·  a}}$ $\color{#697C99}{\texttt{sk ㅤ࣭ }}$ $\color{#6B869A}{\texttt{ㅤׂ　◌𓂂　  }}$ $\color{#7199A1}{\texttt{𓂃}}$
        <br>
@@ -24,9 +24,11 @@
        <br>
        <br>
        <p align="center">
-       <a href="https://pronouns.cc/@hamfoolish"><img src="https://img.shields.io/badge/%20prns.cc-5F5B61?style=flat&textColor=black"> </a>
-       $\color{#615F8C}{\texttt{ ⌒⌒ ᛝ ⌒⌒}}$
- <a href="https://haljordan.atabook.org/"><img src="https://img.shields.io/badge/%20atabook-7199A1?style=flat&textColor=white"> </a>
+       <a href="https://pronouns.cc/@hamfoolish"><img src="https://img.shields.io/badge/%20prns.cc-4B473A?style=flat&textColor=black"> </a>
+$\color{#5F5B61}{\texttt{ ⌒⌒}}$ $\color{#615F8C}{\texttt{ ᛝ ⌒⌒}}$
+<a href="https://"><img src="https://img.shields.io/badge/%20fluffle-697C99?style=flat&textColor=white"> </a>
+        $\color{#6B869A}{\texttt{ ⌒⌒}}$ $\color{#7199A1}{\texttt{ᛝ ⌒⌒}}$
+        <a href="https://haljordan.atabook.org/"><img src="https://img.shields.io/badge/%20atabook-7199A1?style=flat&textColor=white"> </a>
        </p>
     </td>
    </tr>
@@ -49,7 +51,7 @@
   <td align="center" style="border: 2px solid #615F8C; padding: 5px;">
   $\color{#5F5B61}{\texttt{                ۫   }}$ $\color{#615F8C}{\texttt{  𐂯ᩙ᩠𓏼  iw}}$ $\color{#697C99}{\texttt{c  ‎𓋰}}$ $\color{#6B869A}{\texttt{ sys}}$ 
        <br> <br>
-   $\color{#5F5B61}{\texttt{               　➣  𓏏}}$ $\color{#615F8C}{\texttt{   bpd}}$ $\color{#697C99}{\texttt{ ‎ ꫂ᭪݁  b}}$ $\color{#6B869A}{\texttt{pd  𝄞 }}$ $\color{#7199A1}{\texttt{♪}}$
+   $\color{#5F5B61}{\texttt{               　➣  𓏏}}$ $\color{#615F8C}{\texttt{   bpd}}$ $\color{#697C99}{\texttt{ ‎ ꫂ᭪݁  a}}$ $\color{#6B869A}{\texttt{sd  𝄞 }}$ $\color{#7199A1}{\texttt{♪}}$
   </td>
    </tr>
   </table>
