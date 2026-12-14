@@ -44,11 +44,9 @@
  <p align="left">
   <img alt="1000001720" src="https://github.com/user-attachments/assets/24aaebf1-1dfb-45cc-a523-7c4bfe3bfdb4" />
  </p>
-  $\color{#5F5B61}{\texttt{                ۫   }}$ $\color{#615F8C}{\texttt{  𐂯ᩙ᩠𓏼  iw}}$ $\color{#697C99}{\texttt{c  ‎𓋰}}$ $\color{#6B869A}{\texttt{ sys}}$
+  $\color{#5F5B61}{\texttt{                ۫   }}$ $\color{#615F8C}{\texttt{  𐂯ᩙ᩠𓏼  iw}}$ $\color{#697C99}{\texttt{c  ‎𓋰}}$ $\color{#6B869A}{\texttt{ sys}}$ 
+       <br>
    $\color{#5F5B61}{\texttt{               　➣  𓏏}}$ $\color{#615F8C}{\texttt{   bpd}}$ $\color{#697C99}{\texttt{ ‎ ꫂ᭪݁  b}}$ $\color{#6B869A}{\texttt{pd  𝄞 }}$ $\color{#7199A1}{\texttt{♪}}$
- ⠀                ۫   𐂯ᩙ᩠𓏼  iwc  ‎𓋰 sys    
-               　➣  𓏏   bpd ‎ ꫂ᭪݁  bpd  𝄞 ♪ 
-       <photo banner>
   <br>
   <br>
   <br>
