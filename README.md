@@ -44,9 +44,15 @@
  <p align="left">
   <img alt="1000001720" src="https://github.com/user-attachments/assets/24aaebf1-1dfb-45cc-a523-7c4bfe3bfdb4" />
  </p>
+  <table>
+   <tr>
+  <td align="center" style="border: 2px solid #615F8C; padding: 5px;">
   $\color{#5F5B61}{\texttt{                ۫   }}$ $\color{#615F8C}{\texttt{  𐂯ᩙ᩠𓏼  iw}}$ $\color{#697C99}{\texttt{c  ‎𓋰}}$ $\color{#6B869A}{\texttt{ sys}}$ 
-       <br>
+       <br> <br>
    $\color{#5F5B61}{\texttt{               　➣  𓏏}}$ $\color{#615F8C}{\texttt{   bpd}}$ $\color{#697C99}{\texttt{ ‎ ꫂ᭪݁  b}}$ $\color{#6B869A}{\texttt{pd  𝄞 }}$ $\color{#7199A1}{\texttt{♪}}$
+  </td>
+   </tr>
+  </table>
   <br>
   <br>
   <br>
