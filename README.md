@@ -58,5 +58,13 @@ $\color{#5F5B61}{\texttt{ ⌒⌒}}$ $\color{#615F8C}{\texttt{ ᛝ ⌒⌒}}$
   <br>
   <br>
   <br>
+   <img width="2500" height="1162" alt="1000001737" src="https://github.com/user-attachments/assets/a07f1b8f-5ce6-4432-9673-47938b6bd56d" />
+
+<img width="1100" height="320" alt="1000001736" src="https://github.com/user-attachments/assets/480beae1-f238-4131-8c09-1c1fbfd9737b" />
+
+
+   <br>
+  <br>
+  <br>
   <img alt="1000001696" src="https://github.com/user-attachments/assets/1e9b4da5-9e58-4122-892f-d4305dfaef17" />
 </div>
