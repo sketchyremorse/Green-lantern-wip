@@ -24,8 +24,9 @@
        <br>
        <br>
        <p align="center">
-       <a href="https://pronouns.cc/@hamfoolish"><img src="https://img.shields.io/badge/%20prns.cc-7199A1?style=flat&textColor=black"> </a>
- <a href="https://haljordan.atabook.org/"><img src="https://img.shields.io/badge/%20atabook-3B372E?style=flat&textColor=white"> </a>
+       <a href="https://pronouns.cc/@hamfoolish"><img src="https://img.shields.io/badge/%20prns.cc-5F5B61?style=flat&textColor=black"> </a>
+       $\color{#615F8C}{\texttt{ ⌒⌒ ᛝ ⌒⌒}}$
+ <a href="https://haljordan.atabook.org/"><img src="https://img.shields.io/badge/%20atabook-7199A1?style=flat&textColor=white"> </a>
        </p>
     </td>
    </tr>
