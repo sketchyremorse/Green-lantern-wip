@@ -41,7 +41,7 @@
 <br>
 <br>
 <br>
- <p align="left">
+ <p align="center">
   <img alt="1000001720" src="https://github.com/user-attachments/assets/24aaebf1-1dfb-45cc-a523-7c4bfe3bfdb4" />
  </p>
   <table>
