@@ -65,6 +65,15 @@ $\color{#5F5B61}{\texttt{                ۫   }}$ $\color{#615F8C}{\texttt{  �
 <br> 
 <br>
 $\color{#5F5B61}{\texttt{               　➣  𓏏}}$ $\color{#615F8C}{\texttt{   bpd}}$ $\color{#697C99}{\texttt{ ‎ ꫂ᭪݁  a}}$ $\color{#6B869A}{\texttt{sd  𝄞 }}$ $\color{#7199A1}{\texttt{♪}}$
+<br>
+<br>
+<details>
+<summary>byi</summary>
+ﾟ𐦍༘⋆ ┆⋮ i can be pretty clingy once i'm comfortable with you, i'm also very emotionally unaware with my emotions due to alexithymia (a symptom of my borderline personality disorder and autism), i won't get what you mean in a text sometimes.
+<br>
+<br>
+꒰ঌ ໒꒱୭˚. ᵎᵎ┆⋮ we're also a disassociative identity disorder (did) system, which mean we'll type, act, react differently and that our memory and energy vary differently. some of us also have a typing quirk, just ask the alter for a translation if you don't understand.
+</details>
 </td>
 </tr>
 </table>
