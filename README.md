@@ -1,22 +1,25 @@
 <div align="center">
- <pfp delete><img width="400" alt="1000001752" src="https://github.com/user-attachments/assets/1bd9f2d5-c8c1-4aeb-be3f-14ed0b82f477" />
-<img width="400" alt="1000001751" src="https://github.com/user-attachments/assets/ca61abb8-8e9c-494f-9420-25a38080aa7a" />
-
- <img alt="1000001737" src="https://github.com/user-attachments/assets/a07f1b8f-5ce6-4432-9673-47938b6bd56d" />
+ <pfp delete>
+  <img width="400" alt="1000001752" src="https://github.com/user-attachments/assets/1bd9f2d5-c8c1-4aeb-be3f-14ed0b82f477" />
+  <img width="400" alt="1000001751" src="https://github.com/user-attachments/assets/ca61abb8-8e9c-494f-9420-25a38080aa7a" />
+ </pfp>
+<br>
+  <img alt="1000001737" src="https://github.com/user-attachments/assets/a07f1b8f-5ce6-4432-9673-47938b6bd56d" />
 <br>
 <br>
 <br>
- <img alt="1000001705" src="https://github.com/user-attachments/assets/f41dd407-cdf1-4f26-9885-8aa961fe5f9d" />
+  <img alt="1000001705" src="https://github.com/user-attachments/assets/f41dd407-cdf1-4f26-9885-8aa961fe5f9d" />
 <br>
 <br>
 <br>
  <table>
-   <tr>
-    <td>
-      <img alt="1000001697" src="https://github.com/user-attachments/assets/d6c64498-6063-49bc-b9af-036d2e66c257" />
-    </td>
-    <td>
-      <chibi icon>
+  <tr>
+   <td>
+    <img alt="1000001697" src="https://github.com/user-attachments/assets/d6c64498-6063-49bc-b9af-036d2e66c257" />
+   </td>
+   <td>
+    <img width="400" alt="1000001760" src="https://github.com/user-attachments/assets/36e84140-82a8-48cd-8527-54e0d7e2a2c7" />
+ <br>
       $\color{#4B473A}{\texttt{⠀𝄞　　}}$ $\color{#5F5B61}{\texttt{𓏼　　}}$ $\color{#615F8C}{\texttt{◜ ͡  　　}}$ $\color{#697C99}{\texttt{𓈒 　　}}$ $\color{#6B869A}{\texttt{ ݁　　　}}$ $\color{#7199A1}{\texttt{♪}}$
        <br>
        $\color{#4B473A}{\texttt{　　　}}$ $\color{#5F5B61}{\texttt{ꔫ}}$ $\color{#615F8C}{\texttt{　𐔌   .  ⋮ h}}$ $\color{#697C99}{\texttt{al﹕gam}}$ $\color{#6B869A}{\texttt{bit  .ᐟ  ֹ 　}}$ $\color{#7199A1}{\texttt{it  .ᐟ  ֹ 　₊}}$
@@ -33,6 +36,9 @@ $\color{#5F5B61}{\texttt{ ⌒⌒}}$ $\color{#615F8C}{\texttt{ ᛝ ⌒⌒}}$
         $\color{#6B869A}{\texttt{ ⌒⌒}}$ $\color{#7199A1}{\texttt{ᛝ ⌒⌒}}$
         <a href="https://haljordan.atabook.org/"><img src="https://img.shields.io/badge/%20atabook-7199A1?style=flat&textColor=white"> </a>
        </p>
+<br>
+   <p align="center">
+  <img width="300" alt="1000001762" src="https://github.com/user-attachments/assets/0b21f154-44b7-4bd9-b057-2d781bebeaa0" />
     </td>
    </tr>
  </table>
@@ -53,6 +59,7 @@ $\color{#5F5B61}{\texttt{ ⌒⌒}}$ $\color{#615F8C}{\texttt{ ᛝ ⌒⌒}}$
  </p>
   <table>
    <tr>
+   <br>
   <td align="center" style="border: 2px solid #615F8C; padding: 5px;">
   $\color{#5F5B61}{\texttt{                ۫   }}$ $\color{#615F8C}{\texttt{  𐂯ᩙ᩠𓏼  iw}}$ $\color{#697C99}{\texttt{c  ‎𓋰}}$ $\color{#6B869A}{\texttt{ sys}}$ 
        <br> <br>
