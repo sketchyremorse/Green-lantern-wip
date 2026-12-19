@@ -73,7 +73,7 @@ $\color{#4E4A40}{\texttt{ﾟ𐦍༘⋆ }}$ $\color{#524E47}{\texttt{┆⋮ }}$ $
 <br>
 $\color{#524E49}{\texttt{with }}$ $\color{#575351}{\texttt{my }}$ $\color{#5B575A}{\texttt{emotions }}$ $\color{#615D6C}{\texttt{due }}$ $\color{#5F5C73}{\texttt{to }}$ $\color{#605E84}{\texttt{alexithymia }}$ $\color{#63668F}{\texttt{(a }}$ $\color{#646C92}{\texttt{symptom }}$ $\color{#687A98}{\texttt{of }}$ $\color{#697D99}{\texttt{my }}$ $\color{#697F99}{\texttt{borderline }}$ $\color{#6B889B}{\texttt{personality }}$ $\color{#6F959F}{\texttt{disorder}}$ 
 <br>
-$\color{#54504C}{\texttt{and }}$ $\color{#54504C}{\texttt{autism), }}$ $\color{#54504C}{\texttt{i }}$ $\color{#54504C}{\texttt{won't }}$ $\color{#54504C}{\texttt{get }}$ $\color{#54504C}{\texttt{what }}$ $\color{#54504C}{\texttt{you }}$ $\color{#54504C}{\texttt{mean }}$ $\color{#54504C}{\texttt{in }}$ $\color{#54504C}{\texttt{a }}$ $\color{#54504C}{\texttt{text }}$ $\color{#54504C}{\texttt{sometimes.}}$
+$\color{#5F5B61}{\texttt{and }}$ $\color{#5F5C6F}{\texttt{autism), }}$ $\color{#605D7B}{\texttt{i }}$ $\color{#605E84}{\texttt{won't }}$ $\color{#61618D}{\texttt{get }}$ $\color{#636890}{\texttt{what }}$ $\color{#667194}{\texttt{you }}$ $\color{#687A98}{\texttt{mean }}$ $\color{#697D99}{\texttt{in }}$ $\color{#697E99}{\texttt{a }}$ $\color{#698099}{\texttt{text }}$ $\color{#6A8599}{\texttt{sometimes.}}$
 <br>
 <br>
 ꒰ঌ ໒꒱୭˚. ᵎᵎ┆⋮ we're also a disassociative identity disorder (did) system, which mean we'll type, 
