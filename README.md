@@ -68,7 +68,7 @@ $\color{#5F5B61}{\texttt{               　➣  𓏏}}$ $\color{#615F8C}{\texttt
 <br>
 <br>
 <details>
-<summary>byi</summary>
+<summary>$\color{#697C99}{\texttt{byi}}$</summary>
 $\color{#4E4A40}{\texttt{ﾟ𐦍༘⋆ }}$ $\color{#524E47}{\texttt{┆⋮ }}$ $\color{#54504C}{\texttt{i }}$ $\color{#565250}{\texttt{can }}$ $\color{#5A5657}{\texttt{be }}$ $\color{#5D595D}{\texttt{pretty }}$ $\color{#5F5C6D}{\texttt{clingy }}$ $\color{#605D7E}{\texttt{once }}$ $\color{#605E86}{\texttt{i'm }}$ $\color{#61618D}{\texttt{comfortable }}$ $\color{#677797}{\texttt{with }}$ $\color{#697D99}{\texttt{you, }}$ $\color{#698099}{\texttt{i'm }}$ $\color{#6A8299}{\texttt{also }}$ $\color{#6B869A}{\texttt{very }}$ $\color{#6D8D9C}{\texttt{emotionally }}$ $\color{#7199A1}{\texttt{unaware }}$
 <br>
 $\color{#524E49}{\texttt{with }}$ $\color{#575351}{\texttt{my }}$ $\color{#5B575A}{\texttt{emotions }}$ $\color{#615D6C}{\texttt{due }}$ $\color{#5F5C73}{\texttt{to }}$ $\color{#605E84}{\texttt{alexithymia }}$ $\color{#63668F}{\texttt{(a }}$ $\color{#646C92}{\texttt{symptom }}$ $\color{#687A98}{\texttt{of }}$ $\color{#697D99}{\texttt{my }}$ $\color{#697F99}{\texttt{borderline }}$ $\color{#6B889B}{\texttt{personality }}$ $\color{#6F959F}{\texttt{disorder}}$ 
@@ -78,11 +78,11 @@ $\color{#5F5B61}{\texttt{and }}$ $\color{#5F5C6F}{\texttt{autism), }}$ $\color{#
 <br>
 $\color{#4F4B43}{\texttt{꒰ঌ ໒꒱୭˚. }}$ $\color{#575351}{\texttt{ᵎᵎ┆⋮ }}$ $\color{#5D595D}{\texttt{we're }}$ $\color{#5F5B68}{\texttt{also }}$ $\color{#5F5C6E}{\texttt{a }}$ $\color{#605E84}{\texttt{disassociative }}$ $\color{#646C92}{\texttt{identity }}$ $\color{#687897}{\texttt{disorder }}$ $\color{#697F99}{\texttt{(did) }}$ $\color{#6A8399}{\texttt{system, }}$ $\color{#6C8A9B}{\texttt{which }}$ $\color{#6E909D}{\texttt{mean }}$ $\color{#6F949F}{\texttt{we'll }}$ $\color{#7098A0}{\texttt{type, }}$
 <br>
-act, react differently and that our memory and energy vary differently. some of us 
+$\color{#575351}{\texttt{act, }}$ $\color{#575351}{\texttt{react }}$ $\color{#575351}{\texttt{differently }}$ $\color{#575351}{\texttt{and }}$ $\color{#575351}{\texttt{that }}$ $\color{#575351}{\texttt{our }}$ $\color{#575351}{\texttt{memory }}$ $\color{#575351}{\texttt{and }}$ $\color{#575351}{\texttt{energy }}$ $\color{#575351}{\texttt{vary }}$ $\color{#575351}{\texttt{differently. }}$ $\color{#575351}{\texttt{some }}$ $\color{#575351}{\texttt{of }}$ $\color{#575351}{\texttt{us }}$
 <br>
-also have a typing quirk, just ask the alter for a 
+$\color{#575351}{\texttt{also }}$ $\color{#575351}{\texttt{have }}$ $\color{#575351}{\texttt{a }}$ $\color{#575351}{\texttt{typing }}$ $\color{#575351}{\texttt{quirk, }}$ $\color{#575351}{\texttt{just }}$ $\color{#575351}{\texttt{ask }}$ $\color{#575351}{\texttt{the }}$ $\color{#575351}{\texttt{alter }}$ $\color{#575351}{\texttt{for }}$ $\color{#575351}{\texttt{a }}$
 <br>
-translation if you don't understand.
+$\color{#575351}{\texttt{translation }}$ $\color{#575351}{\texttt{if }}$ $\color{#575351}{\texttt{you }}$ $\color{#575351}{\texttt{don't }}$ $\color{#575351}{\texttt{understand.}}$
 </details>
 </td>
 </tr>
