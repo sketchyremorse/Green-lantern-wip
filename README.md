@@ -80,9 +80,9 @@ $\color{#4F4B43}{\texttt{꒰ঌ ໒꒱୭˚. }}$ $\color{#575351}{\texttt{ᵎᵎ
 <br>
 $\color{#54504C}{\texttt{act, }}$ $\color{#595555}{\texttt{react }}$ $\color{#5F5B69}{\texttt{differently }}$ $\color{#605D7C}{\texttt{and }}$ $\color{#605E85}{\texttt{that }}$ $\color{#61608C}{\texttt{our }}$ $\color{#646C92}{\texttt{memory }}$ $\color{#677596}{\texttt{and }}$ $\color{#697D99}{\texttt{energy }}$ $\color{#6A8199}{\texttt{vary }}$ $\color{#6B869A}{\texttt{differently. }}$ $\color{#6E909D}{\texttt{some }}$ $\color{#6F949F}{\texttt{of }}$ $\color{#7097A0}{\texttt{us }}$
 <br>
-$\color{#575351}{\texttt{also }}$ $\color{#575351}{\texttt{have }}$ $\color{#575351}{\texttt{a }}$ $\color{#575351}{\texttt{typing }}$ $\color{#575351}{\texttt{quirk, }}$ $\color{#575351}{\texttt{just }}$ $\color{#575351}{\texttt{ask }}$ $\color{#575351}{\texttt{the }}$ $\color{#575351}{\texttt{alter }}$ $\color{#575351}{\texttt{for }}$ $\color{#575351}{\texttt{a }}$
+$\color{#5F5C6F}{\texttt{also }}$ $\color{#605D7A}{\texttt{have }}$ $\color{#605E83}{\texttt{a }}$ $\color{#615F8C}{\texttt{typing }}$ $\color{#646A91}{\texttt{quirk, }}$ $\color{#667395}{\texttt{just }}$ $\color{#687B98}{\texttt{ask }}$ $\color{#697E99}{\texttt{the }}$ $\color{#6A8199}{\texttt{alter }}$ $\color{#6A8399}{\texttt{for }}$ $\color{#6A8599}{\texttt{a }}$
 <br>
-$\color{#575351}{\texttt{translation }}$ $\color{#575351}{\texttt{if }}$ $\color{#575351}{\texttt{you }}$ $\color{#575351}{\texttt{don't }}$ $\color{#575351}{\texttt{understand.}}$
+$\color{#605E87}{\texttt{translation }}$ $\color{#62658E}{\texttt{if }}$ $\color{#646C91}{\texttt{you }}$ $\color{#667294}{\texttt{don't }}$ $\color{#697E99}{\texttt{understand.}}$
 </details>
 </td>
 </tr>
