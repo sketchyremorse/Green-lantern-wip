@@ -76,7 +76,7 @@ $\color{#524E49}{\texttt{with }}$ $\color{#575351}{\texttt{my }}$ $\color{#5B575
 $\color{#5F5B61}{\texttt{and }}$ $\color{#5F5C6F}{\texttt{autism), }}$ $\color{#605D7B}{\texttt{i }}$ $\color{#605E84}{\texttt{won't }}$ $\color{#61618D}{\texttt{get }}$ $\color{#636890}{\texttt{what }}$ $\color{#667194}{\texttt{you }}$ $\color{#687A98}{\texttt{mean }}$ $\color{#697D99}{\texttt{in }}$ $\color{#697E99}{\texttt{a }}$ $\color{#698099}{\texttt{text }}$ $\color{#6A8599}{\texttt{sometimes.}}$
 <br>
 <br>
-꒰ঌ ໒꒱୭˚. ᵎᵎ┆⋮ we're also a disassociative identity disorder (did) system, which mean we'll type, 
+$\color{#4F4B43}{\texttt{꒰ঌ ໒꒱୭˚. }}$ $\color{#575351}{\texttt{ᵎᵎ┆⋮ }}$ $\color{#5D595D}{\texttt{we're }}$ $\color{#5F5B68}{\texttt{also }}$ $\color{#5F5C6E}{\texttt{a }}$ $\color{#605E84}{\texttt{disassociative }}$ $\color{#646C92}{\texttt{identity }}$ $\color{#687897}{\texttt{disorder }}$ $\color{#697F99}{\texttt{(did) }}$ $\color{#6A8399}{\texttt{system, }}$ $\color{#6C8A9B}{\texttt{which }}$ $\color{#6E909D}{\texttt{mean }}$ $\color{#6F949F}{\texttt{we'll }}$ $\color{#7098A0}{\texttt{type, }}$
 <br>
 act, react differently and that our memory and energy vary differently. some of us 
 <br>
