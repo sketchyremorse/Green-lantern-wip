@@ -71,9 +71,9 @@ $\color{#5F5B61}{\texttt{               　➣  𓏏}}$ $\color{#615F8C}{\texttt
 <summary>byi</summary>
 $\color{#4E4A40}{\texttt{ﾟ𐦍༘⋆ }}$ $\color{#524E47}{\texttt{┆⋮ }}$ $\color{#54504C}{\texttt{i }}$ $\color{#565250}{\texttt{can }}$ $\color{#5A5657}{\texttt{be }}$ $\color{#5D595D}{\texttt{pretty }}$ $\color{#5F5C6D}{\texttt{clingy }}$ $\color{#605D7E}{\texttt{once }}$ $\color{#605E86}{\texttt{i'm }}$ $\color{#61618D}{\texttt{comfortable }}$ $\color{#677797}{\texttt{with }}$ $\color{#697D99}{\texttt{you, }}$ $\color{#698099}{\texttt{i'm }}$ $\color{#6A8299}{\texttt{also }}$ $\color{#6B869A}{\texttt{very }}$ $\color{#6D8D9C}{\texttt{emotionally }}$ $\color{#7199A1}{\texttt{unaware }}$
 <br>
-with my emotions due to alexithymia (a symptom of my borderline personality disorder 
+$\color{#524E49}{\texttt{with }}$ $\color{#575351}{\texttt{my }}$ $\color{#5B575A}{\texttt{emotions }}$ $\color{#615D6C}{\texttt{due }}$ $\color{#5F5C73}{\texttt{to }}$ $\color{#605E84}{\texttt{alexithymia }}$ $\color{#63668F}{\texttt{(a }}$ $\color{#646C92}{\texttt{symptom }}$ $\color{#687A98}{\texttt{of }}$ $\color{#697D99}{\texttt{my }}$ $\color{#697F99}{\texttt{borderline }}$ $\color{#6B889B}{\texttt{personality }}$ $\color{#6F959F}{\texttt{disorder}}$ 
 <br>
-and autism), i won't get what you mean in a text sometimes.
+$\color{#54504C}{\texttt{and }}$ $\color{#54504C}{\texttt{autism), }}$ $\color{#54504C}{\texttt{i }}$ $\color{#54504C}{\texttt{won't }}$ $\color{#54504C}{\texttt{get }}$ $\color{#54504C}{\texttt{what }}$ $\color{#54504C}{\texttt{you }}$ $\color{#54504C}{\texttt{mean }}$ $\color{#54504C}{\texttt{in }}$ $\color{#54504C}{\texttt{a }}$ $\color{#54504C}{\texttt{text }}$ $\color{#54504C}{\texttt{sometimes.}}$
 <br>
 <br>
 ꒰ঌ ໒꒱୭˚. ᵎᵎ┆⋮ we're also a disassociative identity disorder (did) system, which mean we'll type, 
