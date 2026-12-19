@@ -69,7 +69,7 @@ $\color{#5F5B61}{\texttt{               　➣  𓏏}}$ $\color{#615F8C}{\texttt
 <br>
 <details>
 <summary>byi</summary>
-ﾟ𐦍༘⋆ ┆⋮ i can be pretty clingy once i'm comfortable with you, i'm also very emotionally unaware 
+$\color{#5F5B61}{\texttt{ﾟ𐦍༘⋆ }}$ $\color{#5F5B61}{\texttt{┆⋮ }}$ $\color{#5F5B61}{\texttt{i }}$ $\color{#5F5B61}{\texttt{can }}$ $\color{#5F5B61}{\texttt{be }}$ $\color{#5F5B61}{\texttt{pretty }}$ $\color{#5F5B61}{\texttt{clingy }}$ $\color{#5F5B61}{\texttt{once }}$ $\color{#5F5B61}{\texttt{i'm }}$ $\color{#5F5B61}{\texttt{comfortable }}$ $\color{#5F5B61}{\texttt{with }}$ $\color{#5F5B61}{\texttt{you, }}$ $\color{#5F5B61}{\texttt{i'm }}$ $\color{#5F5B61}{\texttt{also }}$ $\color{#5F5B61}{\texttt{very }}$ $\color{#5F5B61}{\texttt{emotionally }}$ $\color{#5F5B61}{\texttt{unaware }}$
 <br>
 with my emotions due to alexithymia (a symptom of my borderline personality disorder 
 <br>
